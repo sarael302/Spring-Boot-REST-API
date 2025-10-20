@@ -1,0 +1,12 @@
+C:\Users\HP\IdeaProjects\tprest\src\main\java\ma\formations\rest\tprest\controller\ArticleController.java
+C:\Users\HP\IdeaProjects\tprest\src\main\java\ma\formations\rest\tprest\controller\ExceptionHandlerController.java
+C:\Users\HP\IdeaProjects\tprest\src\main\java\ma\formations\rest\tprest\dao\DaoImpl.java
+C:\Users\HP\IdeaProjects\tprest\src\main\java\ma\formations\rest\tprest\dao\IDao.java
+C:\Users\HP\IdeaProjects\tprest\src\main\java\ma\formations\rest\tprest\domaine\ArticleConverter.java
+C:\Users\HP\IdeaProjects\tprest\src\main\java\ma\formations\rest\tprest\domaine\ArticleDTO.java
+C:\Users\HP\IdeaProjects\tprest\src\main\java\ma\formations\rest\tprest\domaine\ErrorResponse.java
+C:\Users\HP\IdeaProjects\tprest\src\main\java\ma\formations\rest\tprest\MainApplication.java
+C:\Users\HP\IdeaProjects\tprest\src\main\java\ma\formations\rest\tprest\service\exception\BusinessException.java
+C:\Users\HP\IdeaProjects\tprest\src\main\java\ma\formations\rest\tprest\service\IService.java
+C:\Users\HP\IdeaProjects\tprest\src\main\java\ma\formations\rest\tprest\service\model\Article.java
+C:\Users\HP\IdeaProjects\tprest\src\main\java\ma\formations\rest\tprest\service\ServiceImpl.java
